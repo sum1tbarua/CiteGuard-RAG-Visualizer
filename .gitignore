@@ -1,0 +1,11 @@
+# This ignores Unity's auto-generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Ignore Mac OS hidden files (if applicable)
+.DS_Store
